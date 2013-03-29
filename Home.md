@@ -10,4 +10,4 @@ If anyone wishes to contribute changes to the HTML/JavaScript, please branch tha
 
 **What are the others technologies used to generate the page ?**
 
-* FancyBox : fancybox is a tool for displaying images, html content and multi-media in a Mac-style "lightbox" that floats overtop of web page. (Licensed under both MIT and GPL licenses). It's used to display node information.
+* FancyBox : fancybox is a tool for displaying images, html content and multi-media in a Mac-style "lightbox" that floats overtop of web page. (Licensed under both MIT and GPL licenses). It's used to display node information. More information : [official website](http://fancybox.net/)
