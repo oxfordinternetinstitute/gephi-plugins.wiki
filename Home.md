@@ -11,12 +11,18 @@ If anyone wishes to contribute changes to the HTML/JavaScript, please branch tha
 **Content of the exported folder :**
 
 * config.js
-* css/
-> * style.css
-> * tablet.css
+_This json config file is generated with some information extract from the export dialog of the gephi plugin._
+
+* css/ (style.css, tablet.css)
+
 * data.json
+_This json file contain the whole graph of your project_
+
 * htaccess_example
+
 * images/
+
 * index.html
+
 * js/
 > * excanvas.js 
