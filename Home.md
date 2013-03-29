@@ -13,3 +13,5 @@ If anyone wishes to contribute changes to the HTML/JavaScript, please branch tha
 * **FancyBox** : fancybox is a tool for displaying images, html content and multi-media in a Mac-style "lightbox" that floats overtop of web page. (Licensed under both MIT and GPL licenses). It's used to display node information. More information : [official website](http://fancybox.net/)
 
 * **excanvas** : Used to be abble to use the html5 render canvas under Internet explorer. More info : [http://excanvas.sourceforge.net/](http://excanvas.sourceforge.net/)
+
+* **sigma.js** : Used to draw the graph, sigma is a jquery library to display graph inside a browser using html5 and javascript. More info : [http://sigmajs.org/]
