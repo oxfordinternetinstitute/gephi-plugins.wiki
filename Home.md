@@ -7,3 +7,16 @@ This project contains the gephi plugin code to export a network in json format, 
 It then places these two files (data.json and config.json) into an existing template held as a zip file in this project. That template/zip file comes the network directory in the following repository
 https://github.com/oxfordinternetinstitute/InteractiveVis/tree/master/network
 If anyone wishes to contribute changes to the HTML/JavaScript, please branch that repository. Thanks!
+
+**Content of the exported folder :**
+
+* config.js
+* css/
+> * style.css
+> * tablet.css
+* data.json
+* htaccess_example
+* images/
+* index.html
+* js/
+> * excanvas.js 
